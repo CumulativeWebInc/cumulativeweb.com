@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2026-11-26T01:35:20.691Z",
+  "updated_at": "2026-11-30T22:35:21.900Z",
   "count": 1,
   "tracks": [
     {
-      "artist": "183 Wildboi",
-      "title": "Full Moon",
-      "artwork": "https://cumulativeweb.com/radio/art/183-wildboi-full-moon.jpg",
-      "slot_index": 117,
-      "played_at": "2026-11-26T01:35:20.691Z",
-      "track_ends_at": "2026-11-26T01:37:30.932Z"
+      "artist": "Greg Porn",
+      "title": "Unholy Hunters (Ref 1.0)",
+      "artwork": "https://cumulativeweb.com/assets/artist-greg-porn.jpg",
+      "slot_index": 110,
+      "played_at": "2026-11-30T22:35:21.900Z",
+      "track_ends_at": "2026-11-30T22:36:58.995Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
