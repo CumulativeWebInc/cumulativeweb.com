@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2026-12-01T08:35:19.140Z",
+  "updated_at": "2026-12-01T09:35:23.266Z",
   "count": 1,
   "tracks": [
     {
       "artist": "That Boy Hi Hat",
       "title": "7th Angel",
       "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-7th-angel.jpg",
-      "slot_index": 38,
-      "played_at": "2026-12-01T08:35:19.140Z",
-      "track_ends_at": "2026-12-01T08:37:07.526Z"
+      "slot_index": 57,
+      "played_at": "2026-12-01T09:35:23.266Z",
+      "track_ends_at": "2026-12-01T09:36:14.710Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
