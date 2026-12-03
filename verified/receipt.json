@@ -1,5 +1,5 @@
 {
-  "certified_at": "2026-12-03T01:48:38.591722+00:00",
+  "certified_at": "2026-12-03T02:18:35.101522+00:00",
   "certifier": "CWI-Certify/1.0",
   "passed": 6,
   "total": 6,
@@ -70,7 +70,7 @@
       "http_status": 200,
       "content_type": "application/json",
       "bytes": 2650,
-      "sha256": "3e3f1a6ca2eae294",
+      "sha256": "cf023d1d0df3a0e1",
       "checks": {
         "http_200": true,
         "valid_json": true,
