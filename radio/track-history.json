@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2026-12-02T23:35:19.640Z",
+  "updated_at": "2026-12-03T00:35:20.255Z",
   "count": 1,
   "tracks": [
     {
-      "artist": "King Ahkeem",
-      "title": "Star",
-      "artwork": "https://cumulativeweb.com/radio/art/king-ahkeem-star.jpg",
-      "slot_index": 122,
-      "played_at": "2026-12-02T23:35:19.640Z",
-      "track_ends_at": "2026-12-02T23:35:27.225Z"
+      "artist": "183 Wildboi",
+      "title": "Stunt",
+      "artwork": "https://cumulativeweb.com/radio/art/183-wildboi-stunt.jpg",
+      "slot_index": 11,
+      "played_at": "2026-12-03T00:35:20.255Z",
+      "track_ends_at": "2026-12-03T00:36:21.676Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
