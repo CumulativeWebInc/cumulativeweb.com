@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2026-12-03T02:35:22.078Z",
+  "updated_at": "2026-12-03T03:35:20.409Z",
   "count": 1,
   "tracks": [
     {
       "artist": "183 Wildboi",
       "title": "Stunt",
       "artwork": "https://cumulativeweb.com/radio/art/183-wildboi-stunt.jpg",
-      "slot_index": 49,
-      "played_at": "2026-12-03T02:35:22.078Z",
-      "track_ends_at": "2026-12-03T02:36:46.470Z"
+      "slot_index": 67,
+      "played_at": "2026-12-03T03:35:20.409Z",
+      "track_ends_at": "2026-12-03T03:35:42.706Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
