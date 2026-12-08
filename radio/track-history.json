@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2026-12-08T16:35:21.026Z",
+  "updated_at": "2026-12-08T17:35:20.235Z",
   "count": 1,
   "tracks": [
     {
-      "artist": "Dre50",
-      "title": "Vai Vem Vem",
-      "artwork": "https://cumulativeweb.com/radio/art/dre50-vai-vem-vem.jpg",
-      "slot_index": 102,
-      "played_at": "2026-12-08T16:35:21.026Z",
-      "track_ends_at": "2026-12-08T16:36:22.583Z"
+      "artist": "King Ahkeem",
+      "title": "Embiid",
+      "artwork": "https://cumulativeweb.com/radio/art/king-ahkeem-embiid.jpg",
+      "slot_index": 120,
+      "played_at": "2026-12-08T17:35:20.235Z",
+      "track_ends_at": "2026-12-08T17:36:48.225Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
