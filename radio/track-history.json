@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2026-12-08T03:35:19.885Z",
+  "updated_at": "2026-12-08T04:35:19.718Z",
   "count": 1,
   "tracks": [
     {
       "artist": "That Boy Hi Hat",
-      "title": "Neon Nights pt. 777",
-      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-neon-nights-pt-777.jpg",
-      "slot_index": 116,
-      "played_at": "2026-12-08T03:35:19.885Z",
-      "track_ends_at": "2026-12-08T03:36:09.122Z"
+      "title": "7th Angel",
+      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-7th-angel.jpg",
+      "slot_index": 5,
+      "played_at": "2026-12-08T04:35:19.718Z",
+      "track_ends_at": "2026-12-08T04:37:00.461Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
