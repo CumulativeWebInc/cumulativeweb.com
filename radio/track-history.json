@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2026-12-10T17:35:23.589Z",
+  "updated_at": "2026-12-10T18:35:24.986Z",
   "count": 1,
   "tracks": [
     {
       "artist": "That Boy Hi Hat",
-      "title": "Phantasm",
-      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-phantasm.jpg",
-      "slot_index": 114,
-      "played_at": "2026-12-10T17:35:23.589Z",
-      "track_ends_at": "2026-12-10T17:38:02.028Z"
+      "title": "Shaka Zulu",
+      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-shaka-zulu.jpg",
+      "slot_index": 3,
+      "played_at": "2026-12-10T18:35:24.986Z",
+      "track_ends_at": "2026-12-10T18:37:56.196Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
