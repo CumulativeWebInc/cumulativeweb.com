@@ -1,7 +1,7 @@
 {
   "attestation": "sync-catalog",
   "subject": "CWI Sync Licensing Catalog",
-  "certified_at": "2026-12-11T05:56:19.551641+00:00",
+  "certified_at": "2026-12-11T06:56:17.842681+00:00",
   "track_count": 29,
   "verified_isrcs": 27,
   "checks": {
