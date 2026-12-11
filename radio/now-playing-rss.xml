@@ -5,16 +5,16 @@
   <link>https://cumulativeweb.com/radio.html</link>
   <description>Live now-playing feed for Cumulative Radio 365. Independent airwaves, every day.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 11 Dec 2026 04:35:20 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 05:35:21 GMT</lastBuildDate>
   <atom:link href="https://cumulativeweb.com/radio/now-playing-rss.xml" rel="self" type="application/rss+xml" />
   <atom:link href="https://cwi-machine-data.hp-ace.workers.dev/radio/hub" rel="hub" />
   <item>
-    <title>That Boy Hi Hat - Diabolique</title>
+    <title>That Boy Hi Hat - Rainbows And Roses</title>
     <link>https://cumulativeweb.com/radio.html</link>
-    <description>Now playing on Cumulative Radio 365: That Boy Hi Hat - Diabolique (slot 61, ends 2026-12-11T04:37:16.449Z)</description>
-    <pubDate>Fri, 11 Dec 2026 04:35:20 GMT</pubDate>
-    <guid isPermaLink="false">radio365-61-2026-12-11T04:37:16.449Z</guid>
-    <enclosure url="https://cumulativeweb.com/radio/art/that-boy-hi-hat-diabolique.jpg" type="image/jpeg" />
+    <description>Now playing on Cumulative Radio 365: That Boy Hi Hat - Rainbows And Roses (slot 80, ends 2026-12-11T05:37:31.114Z)</description>
+    <pubDate>Fri, 11 Dec 2026 05:35:21 GMT</pubDate>
+    <guid isPermaLink="false">radio365-80-2026-12-11T05:37:31.114Z</guid>
+    <enclosure url="https://cumulativeweb.com/radio/art/that-boy-hi-hat-rainbows-and-roses.jpg" type="image/jpeg" />
   </item>
  </channel>
 </rss>
