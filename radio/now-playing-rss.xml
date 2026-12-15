@@ -5,16 +5,16 @@
   <link>https://cumulativeweb.com/radio.html</link>
   <description>Live now-playing feed for Cumulative Radio 365. Independent airwaves, every day.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 14 Dec 2026 23:35:22 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 00:35:22 GMT</lastBuildDate>
   <atom:link href="https://cumulativeweb.com/radio/now-playing-rss.xml" rel="self" type="application/rss+xml" />
   <atom:link href="https://cwi-machine-data.hp-ace.workers.dev/radio/hub" rel="hub" />
   <item>
-    <title>Greg Porn - Unholy Hunters (Ref 1.0)</title>
+    <title>That Boy Hi Hat - Zooted Zone</title>
     <link>https://cumulativeweb.com/radio.html</link>
-    <description>Now playing on Cumulative Radio 365: Greg Porn - Unholy Hunters (Ref 1.0) (slot 84, ends 2026-12-14T23:35:31.767Z)</description>
-    <pubDate>Mon, 14 Dec 2026 23:35:22 GMT</pubDate>
-    <guid isPermaLink="false">radio365-84-2026-12-14T23:35:31.767Z</guid>
-    <enclosure url="https://cumulativeweb.com/assets/artist-greg-porn.jpg" type="image/jpeg" />
+    <description>Now playing on Cumulative Radio 365: That Boy Hi Hat - Zooted Zone (slot 104, ends 2026-12-15T00:37:46.119Z)</description>
+    <pubDate>Tue, 15 Dec 2026 00:35:22 GMT</pubDate>
+    <guid isPermaLink="false">radio365-104-2026-12-15T00:37:46.119Z</guid>
+    <enclosure url="https://cumulativeweb.com/radio/art/that-boy-hi-hat-zooted-zone.jpg" type="image/jpeg" />
   </item>
  </channel>
 </rss>
