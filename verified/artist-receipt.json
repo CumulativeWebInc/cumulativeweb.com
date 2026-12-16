@@ -1,7 +1,7 @@
 {
   "attestation": "artist-hihat",
   "subject": "That Boy Hi Hat \u2014 artist surfaces",
-  "certified_at": "2026-12-16T14:56:31.326951+00:00",
+  "certified_at": "2026-12-16T15:56:34.510124+00:00",
   "catalog_tracks": 27,
   "checks": {
     "artist_page_http_200": true,
