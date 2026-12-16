@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2026-12-16T06:35:21.675Z",
+  "updated_at": "2026-12-16T07:35:20.855Z",
   "count": 1,
   "tracks": [
     {
       "artist": "That Boy Hi Hat",
-      "title": "7th Angel",
-      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-7th-angel.jpg",
-      "slot_index": 18,
-      "played_at": "2026-12-16T06:35:21.675Z",
-      "track_ends_at": "2026-12-16T06:37:18.410Z"
+      "title": "Zooted Zone",
+      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-zooted-zone.jpg",
+      "slot_index": 37,
+      "played_at": "2026-12-16T07:35:20.855Z",
+      "track_ends_at": "2026-12-16T07:38:19.118Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
