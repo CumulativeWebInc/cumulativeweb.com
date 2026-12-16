@@ -4,7 +4,7 @@
   "spotify_track_id": "2eSyWmIdPzEMyWejLb2LBj",
   "spotify_url": "https://open.spotify.com/track/2eSyWmIdPzEMyWejLb2LBj",
   "isrc": "QZ8EF2666377",
-  "certified_at": "2026-12-15T23:55:45.705182+00:00",
+  "certified_at": "2026-12-16T00:55:45.505008+00:00",
   "checks": {
     "track_page_http_200": true,
     "track_page_has_isrc": true,
