@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2026-12-16T23:35:45.846Z",
+  "updated_at": "2026-12-17T00:35:21.568Z",
   "count": 1,
   "tracks": [
     {
       "artist": "That Boy Hi Hat",
       "title": "Diabolique",
       "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-diabolique.jpg",
-      "slot_index": 78,
-      "played_at": "2026-12-16T23:35:45.846Z",
-      "track_ends_at": "2026-12-16T23:37:20.412Z"
+      "slot_index": 97,
+      "played_at": "2026-12-17T00:35:21.568Z",
+      "track_ends_at": "2026-12-17T00:36:42.231Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
