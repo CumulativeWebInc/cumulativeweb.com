@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2026-12-17T15:35:22.847Z",
+  "updated_at": "2026-12-17T16:35:20.520Z",
   "count": 1,
   "tracks": [
     {
       "artist": "That Boy Hi Hat",
-      "title": "Warped & Wicked",
-      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-warped-and-wicked.jpg",
-      "slot_index": 118,
-      "played_at": "2026-12-17T15:35:22.847Z",
-      "track_ends_at": "2026-12-17T15:36:27.538Z"
+      "title": "Diabolique",
+      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-diabolique.jpg",
+      "slot_index": 8,
+      "played_at": "2026-12-17T16:35:20.520Z",
+      "track_ends_at": "2026-12-17T16:37:35.150Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
