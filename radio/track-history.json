@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2026-12-18T12:35:22.287Z",
+  "updated_at": "2026-12-18T13:35:21.421Z",
   "count": 1,
   "tracks": [
     {
-      "artist": "King Ahkeem",
-      "title": "Element",
-      "artwork": "https://cumulativeweb.com/radio/art/king-ahkeem-element.jpg",
-      "slot_index": 125,
-      "played_at": "2026-12-18T12:35:22.287Z",
-      "track_ends_at": "2026-12-18T12:38:24.208Z"
+      "artist": "That Boy Hi Hat",
+      "title": "Doves & Diamonds",
+      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-doves-and-diamonds.jpg",
+      "slot_index": 13,
+      "played_at": "2026-12-18T13:35:21.421Z",
+      "track_ends_at": "2026-12-18T13:37:26.220Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
