@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2026-12-18T04:35:28.850Z",
+  "updated_at": "2026-12-18T05:35:22.172Z",
   "count": 1,
   "tracks": [
     {
-      "artist": "That Boy Hi Hat",
-      "title": "Golden Diamond",
-      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-golden-diamond.jpg",
-      "slot_index": 105,
-      "played_at": "2026-12-18T04:35:28.850Z",
-      "track_ends_at": "2026-12-18T04:39:27.110Z"
+      "artist": "King Ahkeem",
+      "title": "Super Solid",
+      "artwork": "https://cumulativeweb.com/radio/art/king-ahkeem-super-solid.jpg",
+      "slot_index": 123,
+      "played_at": "2026-12-18T05:35:22.172Z",
+      "track_ends_at": "2026-12-18T05:37:04.760Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
