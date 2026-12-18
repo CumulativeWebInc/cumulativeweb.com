@@ -1,9 +1,9 @@
 {
   "attestation": "radio-365",
   "subject": "Radio 365 \u2014 Cumulative Web Inc 24/7 stream",
-  "certified_at": "2026-12-18T15:57:30.767362+00:00",
-  "now_playing": "That Boy Hi Hat \u2014 Golden Diamond",
-  "mp3_bridge_attempts": 1,
+  "certified_at": "2026-12-18T17:59:37.275758+00:00",
+  "now_playing": "Greg Porn \u2014 Unholy Hunters (Ref 1.0)",
+  "mp3_bridge_attempts": 3,
   "checks": {
     "nowplaying_http_200": true,
     "nowplaying_valid_json": true,
@@ -11,9 +11,9 @@
     "nowplaying_has_artist": true,
     "hls_http_200": true,
     "hls_valid_playlist": true,
-    "mp3_bridge_healthy": true,
-    "mp3_bridge_ok_true": true,
-    "mp3_stream_serves_audio": true
+    "mp3_bridge_healthy": false,
+    "mp3_bridge_ok_true": false,
+    "mp3_stream_serves_audio": false
   },
-  "all_pass": true
+  "all_pass": false
 }
