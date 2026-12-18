@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2026-12-18T11:35:21.091Z",
+  "updated_at": "2026-12-18T12:35:22.287Z",
   "count": 1,
   "tracks": [
     {
-      "artist": "That Boy Hi Hat",
-      "title": "7th Angel",
-      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-7th-angel.jpg",
-      "slot_index": 106,
-      "played_at": "2026-12-18T11:35:21.091Z",
-      "track_ends_at": "2026-12-18T11:37:47.015Z"
+      "artist": "King Ahkeem",
+      "title": "Element",
+      "artwork": "https://cumulativeweb.com/radio/art/king-ahkeem-element.jpg",
+      "slot_index": 125,
+      "played_at": "2026-12-18T12:35:22.287Z",
+      "track_ends_at": "2026-12-18T12:38:24.208Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
