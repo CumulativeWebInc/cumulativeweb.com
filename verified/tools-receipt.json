@@ -2,7 +2,7 @@
   "attestation": "mcp-tools",
   "subject": "CWI Discovery Engine \u2014 MCP server (30 tools)",
   "endpoint": "https://cwi-machine-data.hp-ace.workers.dev/mcp",
-  "certified_at": "2026-12-21T22:58:16.278733+00:00",
+  "certified_at": "2026-12-21T23:57:58.145176+00:00",
   "tool_count": 30,
   "first_tool": "find_tracks_for_brief",
   "checks": {
