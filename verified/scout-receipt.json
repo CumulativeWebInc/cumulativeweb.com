@@ -2,8 +2,8 @@
   "attestation": "scout-api",
   "subject": "CWI Scout API \u2014 no-install track discovery",
   "endpoint": "https://cwi-machine-data.hp-ace.workers.dev/api/scout",
-  "certified_at": "2026-12-22T22:56:23.501062+00:00",
-  "response_time_s": 0.97,
+  "certified_at": "2026-12-22T23:56:21.763144+00:00",
+  "response_time_s": 1.24,
   "checks": {
     "scout_http_200": true,
     "scout_under_2s": true,
