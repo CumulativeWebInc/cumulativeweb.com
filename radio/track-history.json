@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2026-12-22T06:36:55.439Z",
+  "updated_at": "2026-12-22T07:35:22.846Z",
   "count": 1,
   "tracks": [
     {
       "artist": "That Boy Hi Hat",
-      "title": "Painted Lady",
-      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-painted-lady.jpg",
-      "slot_index": 129,
-      "played_at": "2026-12-22T06:36:55.439Z",
-      "track_ends_at": "2026-12-22T06:38:15.238Z"
+      "title": "7th Angel",
+      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-7th-angel.jpg",
+      "slot_index": 18,
+      "played_at": "2026-12-22T07:35:22.846Z",
+      "track_ends_at": "2026-12-22T07:38:15.040Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
