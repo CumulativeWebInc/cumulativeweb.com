@@ -5,16 +5,16 @@
   <link>https://cumulativeweb.com/radio.html</link>
   <description>Live now-playing feed for Cumulative Radio 365. Independent airwaves, every day.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 22 Dec 2026 07:35:22 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 08:35:28 GMT</lastBuildDate>
   <atom:link href="https://cumulativeweb.com/radio/now-playing-rss.xml" rel="self" type="application/rss+xml" />
   <atom:link href="https://cwi-machine-data.hp-ace.workers.dev/radio/hub" rel="hub" />
   <item>
-    <title>That Boy Hi Hat - 7th Angel</title>
+    <title>That Boy Hi Hat - Broken Hearts Club</title>
     <link>https://cumulativeweb.com/radio.html</link>
-    <description>Now playing on Cumulative Radio 365: That Boy Hi Hat - 7th Angel (slot 18, ends 2026-12-22T07:38:15.040Z)</description>
-    <pubDate>Tue, 22 Dec 2026 07:35:22 GMT</pubDate>
-    <guid isPermaLink="false">radio365-18-2026-12-22T07:38:15.040Z</guid>
-    <enclosure url="https://cumulativeweb.com/radio/art/that-boy-hi-hat-7th-angel.jpg" type="image/jpeg" />
+    <description>Now playing on Cumulative Radio 365: That Boy Hi Hat - Broken Hearts Club (slot 36, ends 2026-12-22T08:36:10.228Z)</description>
+    <pubDate>Tue, 22 Dec 2026 08:35:28 GMT</pubDate>
+    <guid isPermaLink="false">radio365-36-2026-12-22T08:36:10.228Z</guid>
+    <enclosure url="https://cumulativeweb.com/radio/art/that-boy-hi-hat-broken-hearts-club.jpg" type="image/jpeg" />
   </item>
  </channel>
 </rss>
