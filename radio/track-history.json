@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2026-12-24T11:35:24.273Z",
+  "updated_at": "2026-12-24T12:35:21.367Z",
   "count": 1,
   "tracks": [
     {
       "artist": "That Boy Hi Hat",
-      "title": "Golden Diamond",
-      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-golden-diamond.jpg",
-      "slot_index": 86,
-      "played_at": "2026-12-24T11:35:24.273Z",
-      "track_ends_at": "2026-12-24T11:36:29.294Z"
+      "title": "7th Angel",
+      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-7th-angel.jpg",
+      "slot_index": 106,
+      "played_at": "2026-12-24T12:35:21.367Z",
+      "track_ends_at": "2026-12-24T12:38:43.646Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
