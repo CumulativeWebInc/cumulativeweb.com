@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2026-12-24T13:35:22.143Z",
+  "updated_at": "2026-12-24T14:35:24.368Z",
   "count": 1,
   "tracks": [
     {
-      "artist": "Fleekz",
-      "title": "2K23 Corners",
-      "artwork": "https://cumulativeweb.com/radio/art/fleekz-2k23-corners.jpg",
-      "slot_index": 124,
-      "played_at": "2026-12-24T13:35:22.143Z",
-      "track_ends_at": "2026-12-24T13:36:07.114Z"
+      "artist": "That Boy Hi Hat",
+      "title": "Doves & Diamonds",
+      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-doves-and-diamonds.jpg",
+      "slot_index": 13,
+      "played_at": "2026-12-24T14:35:24.368Z",
+      "track_ends_at": "2026-12-24T14:38:22.851Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
