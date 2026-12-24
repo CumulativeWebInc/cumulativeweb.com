@@ -1,5 +1,5 @@
 {
-  "certified_at": "2026-12-24T16:18:39.673577+00:00",
+  "certified_at": "2026-12-24T16:48:36.233795+00:00",
   "certifier": "CWI-Certify/1.0",
   "passed": 6,
   "total": 6,
@@ -69,8 +69,8 @@
       "url": "https://cwi-machine-data.hp-ace.workers.dev/api/scout?brief=dark%20cyberpunk%20track&limit=2",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 2278,
-      "sha256": "76bc4606071a3b75",
+      "bytes": 2650,
+      "sha256": "762272d35e295952",
       "checks": {
         "http_200": true,
         "valid_json": true,
