@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2026-12-25T03:35:25.012Z",
+  "updated_at": "2026-12-25T04:35:22.902Z",
   "count": 1,
   "tracks": [
     {
       "artist": "That Boy Hi Hat",
-      "title": "Ultimate",
-      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-ultimate.jpg",
-      "slot_index": 127,
-      "played_at": "2026-12-25T03:35:25.012Z",
-      "track_ends_at": "2026-12-25T03:35:49.770Z"
+      "title": "Zooted Zone",
+      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-zooted-zone.jpg",
+      "slot_index": 17,
+      "played_at": "2026-12-25T04:35:22.902Z",
+      "track_ends_at": "2026-12-25T04:37:33.371Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
