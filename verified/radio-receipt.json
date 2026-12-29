@@ -1,9 +1,9 @@
 {
   "attestation": "radio-365",
   "subject": "Radio 365 \u2014 Cumulative Web Inc 24/7 stream",
-  "certified_at": "2026-12-29T14:56:41.388209+00:00",
-  "now_playing": "Dre50 \u2014 Vai Vem Vem",
-  "mp3_bridge_attempts": 2,
+  "certified_at": "2026-12-29T15:57:44.817767+00:00",
+  "now_playing": "That Boy Hi Hat \u2014 Zooted Zone",
+  "mp3_bridge_attempts": 3,
   "checks": {
     "nowplaying_http_200": true,
     "nowplaying_valid_json": true,
@@ -12,8 +12,8 @@
     "hls_http_200": true,
     "hls_valid_playlist": true,
     "mp3_bridge_healthy": true,
-    "mp3_bridge_ok_true": true,
-    "mp3_stream_serves_audio": true
+    "mp3_bridge_ok_true": false,
+    "mp3_stream_serves_audio": false
   },
-  "all_pass": true
+  "all_pass": false
 }
