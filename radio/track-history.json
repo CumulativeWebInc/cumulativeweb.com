@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2026-12-29T03:35:22.964Z",
+  "updated_at": "2026-12-29T04:35:22.736Z",
   "count": 1,
   "tracks": [
     {
       "artist": "That Boy Hi Hat",
-      "title": "Spirits n Shadows",
-      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-spirits-n-shadows.jpg",
-      "slot_index": 115,
-      "played_at": "2026-12-29T03:35:22.964Z",
-      "track_ends_at": "2026-12-29T03:38:28.905Z"
+      "title": "Golden Diamond",
+      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-golden-diamond.jpg",
+      "slot_index": 4,
+      "played_at": "2026-12-29T04:35:22.736Z",
+      "track_ends_at": "2026-12-29T04:39:08.684Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
