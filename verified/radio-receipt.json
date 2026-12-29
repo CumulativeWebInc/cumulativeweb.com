@@ -1,9 +1,9 @@
 {
   "attestation": "radio-365",
   "subject": "Radio 365 \u2014 Cumulative Web Inc 24/7 stream",
-  "certified_at": "2026-12-29T15:57:44.817767+00:00",
-  "now_playing": "That Boy Hi Hat \u2014 Zooted Zone",
-  "mp3_bridge_attempts": 3,
+  "certified_at": "2026-12-29T16:56:13.480175+00:00",
+  "now_playing": "That Boy Hi Hat \u2014 7th Angel",
+  "mp3_bridge_attempts": 1,
   "checks": {
     "nowplaying_http_200": true,
     "nowplaying_valid_json": true,
@@ -12,8 +12,8 @@
     "hls_http_200": true,
     "hls_valid_playlist": true,
     "mp3_bridge_healthy": true,
-    "mp3_bridge_ok_true": false,
-    "mp3_stream_serves_audio": false
+    "mp3_bridge_ok_true": true,
+    "mp3_stream_serves_audio": true
   },
-  "all_pass": false
+  "all_pass": true
 }
