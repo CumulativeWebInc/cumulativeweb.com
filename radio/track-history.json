@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2026-12-30T15:40:52.062Z",
+  "updated_at": "2026-12-30T16:40:55.024Z",
   "count": 1,
   "tracks": [
     {
       "artist": "Greg Porn",
       "title": "Unholy Hunters (Ref 1.0)",
       "artwork": "https://cumulativeweb.com/assets/artist-greg-porn.jpg",
-      "slot_index": 14,
-      "played_at": "2026-12-30T15:40:52.062Z",
-      "track_ends_at": "2026-12-30T15:41:22.022Z"
+      "slot_index": 33,
+      "played_at": "2026-12-30T16:40:55.024Z",
+      "track_ends_at": "2026-12-30T16:41:46.823Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
