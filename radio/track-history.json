@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2026-12-31T03:38:23.383Z",
+  "updated_at": "2026-12-31T04:41:22.071Z",
   "count": 1,
   "tracks": [
     {
       "artist": "That Boy Hi Hat",
-      "title": "Broken Hearts Club",
-      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-broken-hearts-club.jpg",
-      "slot_index": 109,
-      "played_at": "2026-12-31T03:38:23.383Z",
-      "track_ends_at": "2026-12-31T03:39:39.610Z"
+      "title": "Painted Lady",
+      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-painted-lady.jpg",
+      "slot_index": 129,
+      "played_at": "2026-12-31T04:41:22.071Z",
+      "track_ends_at": "2026-12-31T04:42:30.265Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
