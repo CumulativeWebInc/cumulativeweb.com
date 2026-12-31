@@ -5,16 +5,16 @@
   <link>https://cumulativeweb.com/radio.html</link>
   <description>Live now-playing feed for Cumulative Radio 365. Independent airwaves, every day.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 16:39:47 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 17:40:40 GMT</lastBuildDate>
   <atom:link href="https://cumulativeweb.com/radio/now-playing-rss.xml" rel="self" type="application/rss+xml" />
   <atom:link href="https://cwi-machine-data.hp-ace.workers.dev/radio/hub" rel="hub" />
   <item>
-    <title>That Boy Hi Hat - Diabolique</title>
+    <title>That Boy Hi Hat - Phantasm</title>
     <link>https://cumulativeweb.com/radio.html</link>
-    <description>Now playing on Cumulative Radio 365: That Boy Hi Hat - Diabolique (slot 94, ends 2026-12-31T16:40:07.538Z)</description>
-    <pubDate>Thu, 31 Dec 2026 16:39:47 GMT</pubDate>
-    <guid isPermaLink="false">radio365-94-2026-12-31T16:40:07.538Z</guid>
-    <enclosure url="https://cumulativeweb.com/radio/art/that-boy-hi-hat-diabolique.jpg" type="image/jpeg" />
+    <description>Now playing on Cumulative Radio 365: That Boy Hi Hat - Phantasm (slot 114, ends 2026-12-31T17:44:10.316Z)</description>
+    <pubDate>Thu, 31 Dec 2026 17:40:40 GMT</pubDate>
+    <guid isPermaLink="false">radio365-114-2026-12-31T17:44:10.316Z</guid>
+    <enclosure url="https://cumulativeweb.com/radio/art/that-boy-hi-hat-phantasm.jpg" type="image/jpeg" />
   </item>
  </channel>
 </rss>
