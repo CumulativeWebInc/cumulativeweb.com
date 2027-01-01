@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2027-01-01T21:39:41.800Z",
+  "updated_at": "2027-01-01T22:39:43.463Z",
   "count": 1,
   "tracks": [
     {
-      "artist": "King Ahkeem",
-      "title": "Embiid",
-      "artwork": "https://cumulativeweb.com/radio/art/king-ahkeem-embiid.jpg",
-      "slot_index": 120,
-      "played_at": "2027-01-01T21:39:41.800Z",
-      "track_ends_at": "2027-01-01T21:40:34.749Z"
+      "artist": "That Boy Hi Hat",
+      "title": "Zooted Zone",
+      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-zooted-zone.jpg",
+      "slot_index": 9,
+      "played_at": "2027-01-01T22:39:43.463Z",
+      "track_ends_at": "2027-01-01T22:40:12.169Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
