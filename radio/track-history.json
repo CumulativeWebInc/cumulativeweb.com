@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2027-01-01T22:39:43.463Z",
+  "updated_at": "2027-01-01T23:39:20.583Z",
   "count": 1,
   "tracks": [
     {
       "artist": "That Boy Hi Hat",
-      "title": "Zooted Zone",
-      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-zooted-zone.jpg",
-      "slot_index": 9,
-      "played_at": "2027-01-01T22:39:43.463Z",
-      "track_ends_at": "2027-01-01T22:40:12.169Z"
+      "title": "Doves & Diamonds",
+      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-doves-and-diamonds.jpg",
+      "slot_index": 28,
+      "played_at": "2027-01-01T23:39:20.583Z",
+      "track_ends_at": "2027-01-01T23:40:38.496Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
