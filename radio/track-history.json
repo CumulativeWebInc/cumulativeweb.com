@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2027-01-01T17:40:54.503Z",
+  "updated_at": "2027-01-01T18:39:54.348Z",
   "count": 1,
   "tracks": [
     {
       "artist": "That Boy Hi Hat",
-      "title": "Diabolique",
-      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-diabolique.jpg",
-      "slot_index": 45,
-      "played_at": "2027-01-01T17:40:54.503Z",
-      "track_ends_at": "2027-01-01T17:41:51.936Z"
+      "title": "Doves & Diamonds",
+      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-doves-and-diamonds.jpg",
+      "slot_index": 64,
+      "played_at": "2027-01-01T18:39:54.348Z",
+      "track_ends_at": "2027-01-01T18:42:05.696Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
