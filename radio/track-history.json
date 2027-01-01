@@ -2,16 +2,16 @@
   "station": "Cumulative Radio 365",
   "station_url": "https://cumulativeweb.com/radio.html",
   "hub": "https://cwi-machine-data.hp-ace.workers.dev/radio/hub",
-  "updated_at": "2027-01-01T14:46:47.378Z",
+  "updated_at": "2027-01-01T15:40:50.358Z",
   "count": 1,
   "tracks": [
     {
-      "artist": "King Ahkeem",
-      "title": "Bluefaces 3.0",
-      "artwork": "https://cumulativeweb.com/radio/art/king-ahkeem-bluefaces-3-0.jpg",
-      "slot_index": 121,
-      "played_at": "2027-01-01T14:46:47.378Z",
-      "track_ends_at": "2027-01-01T14:48:39.523Z"
+      "artist": "That Boy Hi Hat",
+      "title": "Diabolique",
+      "artwork": "https://cumulativeweb.com/radio/art/that-boy-hi-hat-diabolique.jpg",
+      "slot_index": 8,
+      "played_at": "2027-01-01T15:40:50.358Z",
+      "track_ends_at": "2027-01-01T15:42:46.808Z"
     }
   ],
   "note": "Refreshed from the live nowplaying endpoint; full history accumulates per refresh."
