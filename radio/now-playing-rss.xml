@@ -5,16 +5,16 @@
   <link>https://cumulativeweb.com/radio.html</link>
   <description>Live now-playing feed for Cumulative Radio 365. Independent airwaves, every day.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 02 Jan 2027 03:39:05 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 04:40:14 GMT</lastBuildDate>
   <atom:link href="https://cumulativeweb.com/radio/now-playing-rss.xml" rel="self" type="application/rss+xml" />
   <atom:link href="https://cwi-machine-data.hp-ace.workers.dev/radio/hub" rel="hub" />
   <item>
-    <title>That Boy Hi Hat - Zooted Zone</title>
+    <title>King Ahkeem - Super Solid</title>
     <link>https://cumulativeweb.com/radio.html</link>
-    <description>Now playing on Cumulative Radio 365: That Boy Hi Hat - Zooted Zone (slot 104, ends 2027-01-02T03:40:36.011Z)</description>
-    <pubDate>Sat, 02 Jan 2027 03:39:05 GMT</pubDate>
-    <guid isPermaLink="false">radio365-104-2027-01-02T03:40:36.011Z</guid>
-    <enclosure url="https://cumulativeweb.com/radio/art/that-boy-hi-hat-zooted-zone.jpg" type="image/jpeg" />
+    <description>Now playing on Cumulative Radio 365: King Ahkeem - Super Solid (slot 123, ends 2027-01-02T04:42:16.418Z)</description>
+    <pubDate>Sat, 02 Jan 2027 04:40:14 GMT</pubDate>
+    <guid isPermaLink="false">radio365-123-2027-01-02T04:42:16.418Z</guid>
+    <enclosure url="https://cumulativeweb.com/radio/art/king-ahkeem-super-solid.jpg" type="image/jpeg" />
   </item>
  </channel>
 </rss>
